@@ -400,7 +400,7 @@ def color_choice_param():
 
 if __name__ == "__main__":
     ensure_files()
-    token = os.getenv("DISCORD_BOT_TOKEN") or "PUT_YOUR_TOKEN_HERE"
+    token = os.getenv("MTM5NDA5MDg2MzI2ODcyODkxMw.G7NNjd.szCJIVbvLaLacfVmfndFz_iLDssrVWENUJqfbs") or "PUT_YOUR_TOKEN_HERE"
     if token == "PUT_YOUR_TOKEN_HERE":
         print("⚠️ ضع توكن البوت في متغير البيئة DISCORD_BOT_TOKEN أو بدّل النص في الملف.")
     BOT.run(token)
